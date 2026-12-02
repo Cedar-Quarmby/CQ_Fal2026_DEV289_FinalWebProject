@@ -162,3 +162,40 @@ img {
 
   /* - - - - End page content styles - - - - */
 }
+
+/* - - - - Nav bar styles - - - - */
+
+/* Styles nav bar */
+
+#navtohome {
+  background-color: #1A1A1A;
+  margin-right: 50px;
+  position: sticky; /* Keeps nav bar visible when scrolling */
+  top: 0;
+  width: 100%;
+  padding: 8px 8px 0 8px;
+  height: 50px;
+  text-align: center;
+}
+
+/* Styles h1 in nav */
+
+#navtohome h1 {
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0;
+  font-family: Inter, sans-serif;
+}
+
+/* Styles hyperlinks */
+
+#navtohome a {
+  color: #E4F277;
+  text-decoration: none;
+}
+
+#navtohome a:hover {
+  text-decoration: underline;
+}
+
+/* - - - - End nav bar styles - - - - */

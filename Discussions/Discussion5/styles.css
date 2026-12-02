@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -5,9 +7,13 @@
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   background-color: aliceblue;
-  max-width: 800px;
   margin: 0 auto;
+}
+
+main {
+  max-width: 800px;
   padding: 1rem;
+  margin: 0 auto;
 }
 
 h1 {
@@ -43,3 +49,41 @@ a[class="attribute-selector"] {
 .transition:hover {
   color: red;
 }
+
+/* - - - - Nav bar styles - - - - */
+
+/* Styles nav bar */
+
+#navtohome {
+  background-color: #1A1A1A;
+  margin-right: 50px;
+  position: sticky; /* Keeps nav bar visible when scrolling */
+  top: 0;
+  width: 100%;
+  padding: 8px 8px 0 8px;
+  height: 50px;
+  text-align: center;
+}
+
+/* Styles h1 in nav */
+
+#navtohome h1 {
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0;
+  font-family: Inter, sans-serif;
+}
+
+/* Styles hyperlinks */
+
+#navtohome a {
+  color: #E4F277;
+  text-decoration: none;
+}
+
+#navtohome a:hover {
+  text-decoration: underline;
+}
+
+/* - - - - End nav bar styles - - - - */
+
