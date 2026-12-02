@@ -1,0 +1,149 @@
+/* -------- PAGE STYLING -------- */
+
+/* Imports "Old Standard TT" and "Cinzel" fonts. */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* Styles body */
+
+body {
+  margin: 20px;
+  font-family: "Old Standard TT", serif;
+  background-color: #F6EDDF;
+}
+
+/* Styles title */
+
+h1 {
+  font-family: Cinzel, serif;
+  color: #150436;
+}
+
+/* -------- END PAGE STYLING -------- */
+
+/* -------- TABLE STYLING -------- */
+
+/* Styles table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Styles table headers */
+
+th {
+  background-color: #562023;
+  border: 1px solid #562023;
+  color: #F6EDDF;
+  padding: 10px;
+}
+
+/* - - - - Table Rows - - - - */
+
+/* Styles table row */
+
+tbody tr {
+  height: 50px;
+  border: 1px solid #896365;
+}
+
+/* Bolds row text on hover */
+
+tr:hover {
+  font-weight: bold;
+}
+
+/* Styles even rows with lighter color */
+
+tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.15);
+  background-blend-mode: overlay;
+}
+
+/* Adds gradients to different reading status */
+
+tr[class="read"] {
+  /* background-image: linear-gradient(#D16942 5%, #DF967B 50%, #D16942 95%);*/
+  background-image: linear-gradient(to right, #DF967B, #D16942);
+}
+
+tr[class="to-read"] {
+  /* background-image: linear-gradient(#CF9D75 5%, #DDBA9E 50%, #CF9D75 95%);*/
+  background-image: linear-gradient(to right, #DDBA9E, #CF9D75);
+}
+
+tr[class="in-progress"] {
+  /* background-image: linear-gradient(#A38276 5%, #BFA89F 50%, #A38276 95%);*/
+  background-image: linear-gradient(to right, #BFA89F, #A38276);
+}
+
+/* Adds gradients to reading status item */
+
+tr[class="to-read"] span[class="status"] {
+  color: white;
+  border: 1px solid #896365;
+  background-image: linear-gradient(to right, #CF9D75, #9B7658);
+}
+
+tr[class="read"] span[class="status"] {
+  color: white;
+  border: 1px solid #896365;
+  background-image: linear-gradient(to right, #D16942, #9D4F32);
+}
+
+tr[class="in-progress"] span[class="status"] {
+  color: white;
+  border: 1px solid #896365;
+  background-image: linear-gradient(to right, #A38276, #7A6259);
+}
+
+/* - - - - End Table Rows - - - - */
+
+/* Styles table data */
+
+td {
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Styles table status items */
+
+span[class="status"] {
+  min-width: 90px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+/* Styles rate items */
+
+span[class^="rate"] > span {
+  border: 1px solid #896365;
+  border-radius: 50%;
+  margin: 2px;
+  height: 20px;
+  width: 20px;
+  background-color: #ffffff36;
+}
+
+span[class~="one"] > :first-child,
+span[class~="two"] > :nth-child(-n+2),
+span[class~="three"] span {
+  background-image: radial-gradient(#cfb311, #b08d00)
+}
+
+/* Styles span */
+
+span {
+  display: inline-block;
+}
+
+/* -------- END TABLE STYLING -------- */
+
+/* Styles footer */
+
+footer {
+  text-align: center;
+}

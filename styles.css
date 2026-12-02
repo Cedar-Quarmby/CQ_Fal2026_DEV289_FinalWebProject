@@ -1,0 +1,149 @@
+/* -------- BASE AND MOBILE STYLING -------- */
+
+/* - - - - Page styles - - - - */
+
+/* Imports "Inter" font. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Styles everything */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Styles body */
+
+body {
+  background-color: #1A1A1A;
+  color: #CCCCCC;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* Styles main */
+
+main {
+  align-items: start;
+  width: 100%;
+}
+
+/* - - - - End page styles - - - - */
+
+/* - - - - Nav bar styles - - - - */
+
+/* Styles nav bar */
+
+nav {
+  background-color: #1A1A1A;
+  margin-right: 50px;
+  position: sticky; /* Keeps nav bar visible when scrolling */
+  top: 0;
+  width: 100%;
+  padding: 8px 8px 0 8px;
+}
+
+/* Styles h1 in nav */
+
+nav h1 {
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Styles hyperlinks */
+
+a {
+  color: #E4F277;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Styles nav list and items */
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  border-bottom: 1px solid #333333;
+}
+
+.nav-list li {
+  border-top: 1px solid #333333;
+  padding: 10px;
+}
+
+/* - - - - End nav bar styles - - - - */
+
+/* - - - - Page content styles - - - - */
+
+/* Styles header and h2 */
+
+header, h2 {
+  font-size: 24px;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+/* Styles page content */
+
+.content {
+  padding-left: 25px;
+}
+
+/* Styles horizontal lines */
+
+hr {
+  color: #333333;
+}
+
+/* - - - - End page content styles - - - - */
+
+/* -------- END BASE AND MOBILE STYLING -------- */
+
+/* -------- TABLET AND DESKTOP STYLING -------- */
+
+@media (min-width: 768px) {
+  /* - - - - Page styles - - - - */
+
+  /* Styles main */
+
+  main {
+    display: grid;
+    grid-template-columns: 1fr 80%; /* Adds columns so nav bar is on left */
+    align-items: start;
+    width: 100%;
+  }
+
+  /* - - - - End page styles - - - - */
+
+  /* - - - - Nav bar styles - - - - */
+
+  /* Styles nav bar */
+
+  nav {
+    grid-column: 1;
+    margin-right: 50px;
+    position: sticky; /* Keeps nav bar visible when scrolling */
+    top: 8px;
+    width: 100%;
+  }
+
+  /* - - - - End nav bar styles - - - - */
+
+  /* - - - - Page content styles - - - - */
+
+  /* Styles page content */
+
+  .content {
+    grid-column: 2;
+    border-left: 1px solid #333333;
+    padding-left: 25px;
+    margin-top: 8px;
+  }
+
+  /* - - - - End page content styles - - - - */
+}

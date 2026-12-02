@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Survey Form</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+
+        <header>
+            <h1 id="title">Video Game Statistical Survey</h1>
+        </header>
+
+        <main>
+            <p id="description">
+                Collecting data on gaming habits.
+            </p>
+
+            <img src="./xbox360controller_pexels.jpg" alt="A black XBOX 360 gaming controller" width="400px">
+
+            <form id="survey-form">
+                <fieldset class="aligned-field">
+                    <label id="name-label" for="name">Name (required):</label>
+                    <input id="name" placeholder="Dude McBro" type="text" name="name" required />
+                </fieldset>
+
+                <fieldset class="aligned-field">
+                    <label id="email-label" for="email">Email address (required):</label>
+                    <input id="email" placeholder="dude@bro.com" type="email" name="email" required />
+                </fieldset>
+
+                <fieldset class="aligned-field">
+                    <label id="number-label" for="number">Age:</label>
+                    <input id="number" type="number" min="1" max="130" placeholder="21" name="age" />
+                </fieldset>
+
+                <fieldset class="aligned-field">
+                    <label id="platform-label" for="platform">Primary gaming platform:</label>
+                    <select id="platform" name="platform">
+                        <option value="">Please choose an option</option>
+                        <option value="pc">PC</option>
+                        <option value="xbox">XBOX</option>
+                        <option value="playstation">PlayStation</option>
+                        <option value="nintendo">Nintendo</option>
+                        <option value="mobile">Mobile</option>
+                    </select>
+                </fieldset>
+
+                
+                <fieldset class="options-list">
+                    <p>How often do you play video games?</p>
+                    <input id="frequency-1" type="radio" name="frequency" value="daily" />
+                    <label for="frequency-1">Daily</label>
+                    <input id="frequency-2" type="radio" name="frequency" value="multiple-per-week" />
+                    <label for="frequency-2">Multiple times a week</label>
+                    <input id="frequency-3" type="radio" name="frequency" value="weekly" />
+                    <label for="frequency-3">Weekly</label>
+                    <input id="frequency-4" type="radio" name="frequency" value="biweekly" />
+                    <label for="frequency-4">Once every few weeks</label>
+                    <input id="frequency-5" type="radio" name="frequency" value="monthly" />
+                    <label for="frequency-5">Once every few months</label>
+                </fieldset>
+
+                <fieldset class="options-list">
+                    <p>Preferred video game genres (select all that apply):</p>
+                    <input type="checkbox" id="genre-1" name="genre-action" value="yes" />
+                    <label for="genre-1">Action-Adventure</label>
+                    <input type="checkbox" id="genre-2" name="genre-rpg" value="yes" />
+                    <label for="genre-2">Role-Playing Games (RPG)</label>
+                    <input type="checkbox" id="genre-3" name="genre-fps" value="yes" />
+                    <label for="genre-3">First-Person Shooter (FPS)</label>
+                    <input type="checkbox" id="genre-4" name="genre-strategy" value="yes" />
+                    <label for="genre-4">Strategy</label>
+                    <input type="checkbox" id="genre-5" name="genre-puzzle" value="yes" />
+                    <label for="genre-5">Puzzle</label>
+                    <input type="checkbox" id="genre-6" name="genre-platformer" value="yes" />
+                    <label for="genre-6">Platformer</label>
+                </fieldset>
+
+                <fieldset>
+                    <label for="comments">Other Comments (optional):</label><br>
+                    <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+                </fieldset>
+
+                <button id="submit" type="submit">Submit</button>
+            </form>
+        </main>
+        
+        <footer>
+            <p>Cedar Quarmby, Fall 2026</p>
+        </footer>
+    </body>
+</html>

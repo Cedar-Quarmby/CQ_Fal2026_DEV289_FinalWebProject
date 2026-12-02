@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <!--
+
+  LAB 3 FIXES
+
+  1. Problem: HTML missing lang
+  Fix: Add lang="en"
+
+  2. Problem: h4 without h3 or h2
+  Fix: Change h4 to h2
+
+  3. Problem: Title not descriptive
+  Fix: Change title to "Eastside Readers Book Club"
+
+  4. Problem: Page description missing
+  Fix: Copy intro text and paste into description
+
+  5. Problem: Images missing alt text
+  Fix: Add alt text
+
+  6. Problem: Table missing caption
+  Fix: Move h2 into table caption
+
+  7. Problem: Table header cells td with bold
+  Fix: Make table header cells th
+
+  8. Problem: Table missing thead and tbody
+  Fix: Add thead and tbody
+
+  9. Problem: Inputs missing labels
+  Fix: Add name and id to inputs, add labels
+
+  10. Problem: Email input type="text"
+  Fix: Change type="text" to type="email"
+
+  11. Problem: Link in "Join the Club" was confusing out of context
+  Fix: Change link to whole sentence
+
+  12. Problem: Contrast in footer text fail WebAIM Contrast Checker
+  Fix: Make text color darker
+
+  13. Problem: Contrast in "Join" button fail WebAIM Contrast Checker
+  Fix: Make background color darker
+
+  14. Problem: Header does not stick
+  Fix: Position: sticky
+
+  -->
+
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta charset="utf-8" />
+    <meta name="description" content="We are a friendly group of readers who meet once a month at the Crossroads Library to talk about a book, drink too much coffee, and argue about endings. Everyone is welcome, whether you read fifty books a year or two." />
+    <title>Eastside Readers Book Club</title>
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="header">
+      <img src="https://placehold.co/160x60/2d3a4a/ffffff?text=Eastside+Readers" class="logo" alt="Text saying 'Eastside Readers'">
+      <div class="nav">
+        <a href="#schedule">Schedule</a>
+        <a href="#books">This Season</a>
+        <a href="#join">Join</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <h1>Eastside Readers Book Club</h1>
+      <p class="intro">We are a friendly group of readers who meet once a month at the Crossroads Library to talk about a book, drink too much coffee, and argue about endings. Everyone is welcome, whether you read fifty books a year or two.</p>
+
+      <table>
+        <caption><h2 id="schedule">Fall Meeting Schedule</h2></caption>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Book</th>
+            <th>Author</th>
+            <th>Host</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Sept 17</td>
+            <td>The Remains of the Day</td>
+            <td>Kazuo Ishiguro</td>
+            <td>Maria</td>
+          </tr>
+          <tr>
+            <td>Oct 15</td>
+            <td>Braiding Sweetgrass</td>
+            <td>Robin Wall Kimmerer</td>
+            <td>Devon</td>
+          </tr>
+          <tr>
+            <td>Nov 19</td>
+            <td>Project Hail Mary</td>
+            <td>Andy Weir</td>
+            <td>Priya</td>
+          </tr>
+          <tr>
+            <td>Dec 17</td>
+            <td>A Christmas Memory</td>
+            <td>Truman Capote</td>
+            <td>Sam</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 id="books">This Season's Picks</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://placehold.co/300x180/c9b79c/2d3a4a?text=Book+Cover" alt="Light brown background with text saying 'Book Cover'">
+          <div class="card-title">Project Hail Mary</div>
+          <p>A lone astronaut wakes up with no memory and one job: save the Earth. Funny, fast, and surprisingly moving.</p>
+          <a href="https://www.goodreads.com/">Read more</a>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/300x180/9cb5c9/2d3a4a?text=Book+Cover" alt="Light blue background with text saying 'Book Cover'">
+          <div class="card-title">Braiding Sweetgrass</div>
+          <p>A botanist and member of the Citizen Potawatomi Nation writes about plants, science, and gratitude.</p>
+          <a href="https://www.goodreads.com/">Read more</a>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/300x180/b9c99c/2d3a4a?text=Book+Cover" alt="Light green background with text saying 'Book Cover'">
+          <div class="card-title">The Remains of the Day</div>
+          <p>An English butler takes a road trip and slowly realizes what his loyalty has cost him.</p>
+          <a href="https://www.goodreads.com/">Read more</a>
+        </div>
+      </div>
+
+      <h2 id="join">Join the Club</h2>
+      <p>Sign up and we'll email you the next book and meeting details. <a href="#">To learn about our club rules, click here.</a></p>
+      <form>
+        <label for="name">Name: </label>
+        <input type="text" name="name" id="name" placeholder="Your name" />
+        <label for="email">Email: </label>
+        <input type="email" name="email" id="email" placeholder="Email address" />
+        <div class="btn" onclick="alert('Thanks for joining!')">Join</div>
+      </form>
+    </div>
+
+    <div class="footer">
+      <p class="note">Meetings are held the third Thursday of every month, 6:30 to 8:00 PM, in Room 2 at the Crossroads Library. Parking is free after 6 PM.</p>
+    </div>
+  </body>
+</html>

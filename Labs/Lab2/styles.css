@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #66BAD1;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 70%;
+  background-color: #0B5519;
+  border-radius: 10px;
+  border: 2px solid #1A1535;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: #1A1535;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.avatar {
+  object-fit: cover;
+  max-width: 70%; /* this makes the image responsive */
+  border: 1px solid white;
+  margin-top: 2rem;
+}
+
+.card-body, .card-footer {
+  margin: 2rem;
+}
+
+h1 {
+  color: #66BAD1;
+  font-family: Fraunces, sans-serif;
+  font-size: 48px;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #949EA2;
+  font-family: "Corormant Garamond", sans-serif;
+}
+
+li, p {
+  color: #949EA2;
+  font-family: Inter, sans-serif;
+}
+
+a {
+  color: lightblue;
+}

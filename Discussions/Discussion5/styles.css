@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: aliceblue;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+h1,
+h2 {
+  color: darkgreen;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* Selectors */
+
+.pseudo-class,
+.transition {
+  color: green;
+}
+
+.pseudo-class:hover {
+  color: red;
+}
+
+a[class="attribute-selector"] {
+  color: green;
+}
+
+.transition {
+  transition-property: color;
+  transition-duration: 1s;
+}
+
+.transition:hover {
+  color: red;
+}

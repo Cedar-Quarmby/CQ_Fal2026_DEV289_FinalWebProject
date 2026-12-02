@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap');
+
+/*
+#383F51 - Charcoal Blue
+#DDDBF1 - Lavender
+#3C4F76 - Dusk Blue
+#D1BEB0 - Pale Oak
+#AB9F9D - Lilac Ash
+*/
+
+h1, h2, h3 {
+    font-family: Oswald;
+    color: #AB9F9D;
+}
+
+body {
+    font-family: Inter;
+    font-size: 18px;
+    color: #DDDBF1;
+    background-color: #383F51;
+    padding-left: 5%;
+}
+
+footer {
+    text-align: center;
+    font-size: 15px;
+    padding-right: 5%;
+}
+
+select {
+    font-family: Inter;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 0.5rem;
+}
+
+.aligned-field label {
+    box-sizing: border-box;
+    display: inline-block;
+    width: 200px;
+}
+
+.options-list label {
+    display: inline-block;
+    margin-right: 15px;
+}

@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 1rem;
+  max-width: 800px;
+  overflow-wrap: break-word;
+  margin: 0 auto;
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 150px;
+  height: 200px;
+  margin: 20px;
+  padding: 10px;
+  font-size: 36px;
+  background-color: whitesmoke;
+  border-radius: 8px;
+  border: 2px solid black;
+  box-shadow: 10px 5px 5px grey;
+}
+
+.left {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.middle {
+  display: flex;
+  align-self: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.right {
+  align-self: flex-end;
+  text-align: right;
+}
+
+header,
+footer {
+  text-align: center;
+  background-color:dodgerblue;
+}
+
+h1, .footer {
+  margin: 0;
+  padding: 10px;
+}
+
+h1, h2 {
+  font-family: "Roboto condensed", sans-serif;
+  color: rgb(1, 1, 102);
+}
+
+h1 {
+  text-transform: uppercase;
+}
+
+body {
+  margin: 0 auto;
+  padding: 0px;
+  font-family: Raleway, sans-serif;
+  background: linear-gradient(lightskyblue, lightblue);
+  width: 100%;
+}
+
+img {
+  width: 25%;
+  margin: auto;
+  display: block
+}
