@@ -57,7 +57,7 @@ img, video {
     border-bottom: 2px solid var(--line-color);
     font-family: Capriola, serif;
     position: fixed;
-    top: 0;
+    top: 50px;
     left: 0;
     gap: 0.5rem;
     width: 100%;
@@ -240,7 +240,7 @@ p {
 
     body {
         flex-direction: column;
-        padding: 160px 1rem 1rem 1rem;
+        padding: 210px 1rem 1rem 1rem;
     }
 
     /* - - - - End page styles - - - - */
@@ -254,7 +254,7 @@ p {
         border-bottom: 2px solid var(--line-color);
         font-family: Capriola, serif;
         position: fixed;
-        top: 0;
+        top: 50px;
         left: 0;
         width: 100%;
         min-height: 70px;
@@ -321,3 +321,42 @@ p {
     /* - - - - End page content styles - - - - */
 
 }
+
+/* - - - - Nav bar styles - - - - */
+
+/* Styles nav bar */
+
+#navtohome {
+    background-color: #1A1A1A;
+    margin-right: 50px;
+    position: fixed; /* Keeps nav bar visible when scrolling */
+    top: 0;
+    width: 100%;
+    padding: 8px 8px 0 8px;
+    height: 50px;
+    text-align: center;
+    z-index: 1001;
+    border-bottom: 1px solid #333333;
+}
+
+/* Styles h1 in nav */
+
+#navtohome h1 {
+    font-size: 32px;
+    font-weight: normal;
+    margin: 0;
+    font-family: Inter, sans-serif;
+}
+
+/* Styles hyperlinks */
+
+#navtohome a {
+    color: #E4F277;
+    text-decoration: none;
+}
+
+#navtohome a:hover {
+    text-decoration: underline;
+}
+
+/* - - - - End nav bar styles - - - - */
