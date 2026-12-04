@@ -39,7 +39,7 @@ nav {
   background-color: #1A1A1A;
   margin-right: 50px;
   position: sticky; /* Keeps nav bar visible when scrolling */
-  top: 0;
+  top: 50px;
   width: 100%;
   padding: 8px 8px 0 8px;
 }

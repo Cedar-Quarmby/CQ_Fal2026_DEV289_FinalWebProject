@@ -2,7 +2,7 @@
 
 /* - - - - Page styles - - - - */
 
-/* Imports "Inter" font. */
+/* Imports "Inter" font */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
@@ -94,10 +94,22 @@ header, h2 {
   padding-left: 25px;
 }
 
+/* Styles images */
+
+img {
+  max-width: 50%;
+}
+
 /* Styles horizontal lines */
 
 hr {
   color: #333333;
+}
+
+/* Styles footer */
+
+footer {
+  text-align: center;
 }
 
 /* - - - - End page content styles - - - - */

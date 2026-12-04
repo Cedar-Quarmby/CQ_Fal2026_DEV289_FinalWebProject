@@ -43,7 +43,7 @@ input:focus-visible, {
   padding: 16px 32px;
   background-color: #2d3a4a;
   position: sticky;
-  top: 0;
+  top: 50px;
   z-index: 1;
 }
 

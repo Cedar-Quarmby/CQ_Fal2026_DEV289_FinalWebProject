@@ -1,0 +1,323 @@
+/* -------- BASE AND MOBILE STYLING -------- */
+
+/* - - - - Page styles - - - - */
+
+/* Color variables */
+
+:root {
+    --background-color: #1A1A1A;    /* Very dark grey */
+    --heading-color: #009999;       /* Cyan */
+    --font-color: #CCCCCC;          /* Dark white */
+    --link-color: #00CCCC;          /* Light cyan */
+    --line-color: #333333;          /* Dark grey */
+    --feature-color: #FF6666;       /* Salmon, orange-pink */
+}
+
+/* Imports "Inter" and "Capriola" fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Capriola&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Styles everything */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Styles body */
+
+body {
+    background-color: var(--background-color);
+    color: var(--font-color);
+    font-family: Inter, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    width: 100%;
+    padding: 160px 1rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Styles image and video */
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* - - - - End page styles - - - - */
+
+/* - - - - Nav bar styles - - - - */
+
+/* Styles header */
+
+#header {
+    background-color: var(--background-color);
+    border-bottom: 2px solid var(--line-color);
+    font-family: Capriola, serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    gap: 0.5rem;
+    width: 100%;
+    min-height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 0.75rem 2rem;
+}
+
+/* Styles header image */
+
+#header-img {
+    width: clamp(180px, 40vw, 512px);
+}
+
+/* Styles nav bar */
+
+#nav-bar {
+    display: flex;
+    gap: 2rem;
+}
+
+/* Styles hyperlinks */
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.nav-link {
+    font-size: 28px;
+}
+
+/* - - - - End nav bar styles - - - - */
+
+/* - - - - Page content styles - - - - */
+
+/* Styles main */
+
+main {
+    align-items: center;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* - - Hero - - */
+
+.hero {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: var(--heading-color);
+}
+
+/* - - Video - - */
+
+.video {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    width: clamp(300px, 80vw, 800px);
+    margin: 10px auto;
+}
+
+#video {  
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+}
+
+/* - - Product summary - - */
+
+.product-summary {
+    grid-row: 3;
+    grid-column: 1 / -1;
+
+    margin: 10px auto;
+    padding: 10px;
+    background-color: var(--line-color);
+    border-radius: 25px;
+}
+
+/* Styles h2 */
+
+h2 {
+    color: var(--feature-color);
+}
+
+/* Styles p text */
+
+p {
+    padding-right: 0;
+    margin: 19.92px 0;
+}
+
+/* - Email form - */
+
+.email-form {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    margin: 10px auto;
+
+    min-height: 200px;
+    width: 80%;
+    padding: 10px;
+    background-color: var(--line-color);
+    border-radius: 25px;
+}
+
+/* - Pricing - */
+
+.pricing {
+    grid-row: 5;
+    grid-column: 1 / -1;
+    margin: 10px auto;
+
+    min-height: 200px;
+    width: 80%;
+    padding: 10px;
+    background-color: var(--line-color);
+    border-radius: 25px;
+}
+
+/* - Canned soupinator - */
+
+.canned-soupinator {
+    grid-row: 6;
+    grid-column: 1 / -1;
+    margin: 10px auto;
+
+    min-height: 200px;
+    width: 80%;
+    padding: 10px;
+    background-color: var(--line-color);
+    border-radius: 25px;
+}
+
+/* - - - - End page content styles - - - - */
+
+/* - - - - Footer styles - - - - */
+
+#footer {
+    border-top: 2px solid var(--line-color);
+    top: 0;
+    left: 0;
+    gap: 2rem;
+    width: 100%;
+    margin: 50px 0 auto auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 2rem;
+    font-family: Capriola, serif;
+}
+
+/* - - - - End footer styles - - - - */
+
+/* -------- END BASE AND MOBILE STYLING -------- */
+
+/* -------- TABLET AND DESKTOP STYLING -------- */
+
+@media (min-width: 768px) {
+
+    /* - - - - Page styles - - - - */
+
+    /* Styles body */
+
+    body {
+        flex-direction: column;
+        padding: 160px 1rem 1rem 1rem;
+    }
+
+    /* - - - - End page styles - - - - */
+
+    /* - - - - Nav bar styles - - - - */
+
+    /* Styles header */
+
+    #header {
+        background-color: var(--background-color);
+        border-bottom: 2px solid var(--line-color);
+        font-family: Capriola, serif;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        min-height: 70px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+        padding: 10px 2rem;
+    }
+
+    /* Styles nav bar */
+
+    #nav-bar {
+        margin-right: 50px;
+    }
+
+    /* - - - - End nav bar styles - - - - */
+
+    /* - - - - Page content styles - - - - */
+
+    /* - Email form - */
+
+    .email-form {
+        grid-row: 4;
+        grid-column: 1;
+        margin: 0 auto;
+
+        min-height: 200px;
+        width: 80%;
+        padding: 10px;
+        background-color: var(--line-color);
+        border-radius: 25px;
+    }
+
+    /* - Pricing - */
+
+    .pricing {
+        grid-row: 4;
+        grid-column: 2;
+        margin: 0 auto;
+
+        min-height: 200px;
+        width: 80%;
+        padding: 10px;
+        background-color: var(--line-color);
+        border-radius: 25px;
+    }
+
+    /* - Canned soupinator - */
+
+    .canned-soupinator {
+        grid-row: 4;
+        grid-column: 3;
+        margin: 0 auto;
+
+        min-height: 200px;
+        width: 80%;
+        padding: 10px;
+        background-color: var(--line-color);
+        border-radius: 25px;
+    }
+
+    /* - - - - End page content styles - - - - */
+
+}

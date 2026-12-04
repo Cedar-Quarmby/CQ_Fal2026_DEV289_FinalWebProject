@@ -35,7 +35,7 @@ body {
 
 .avatar {
   object-fit: cover;
-  max-width: 70%; /* this makes the image responsive */
+  max-width: 50%; /* this makes the image responsive */
   border: 1px solid white;
   margin-top: 2rem;
 }

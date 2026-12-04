@@ -1,0 +1,11 @@
+{
+  "workbench.colorTheme": "Ocean Green: Dark",
+  "chat.agent.enabled": false,
+  "chat.agent.sandbox.network.allowNetwork": false,
+  "chat.agent.sandbox.allowUnsandboxedCommands": false,
+  "chat.agent.sandbox.mcpServers": false,
+  "chat.agent.sandbox.credentials.authenticategh": false,
+  "chat.agent.sandbox.credentials.authenticategit": false,
+  "chat.agent.sandbox.lspServers": false,
+  "workbench.editor.markdownDefaultEditorInAgentsWindow": "off"
+}
