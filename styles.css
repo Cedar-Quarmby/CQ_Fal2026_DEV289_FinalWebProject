@@ -33,6 +33,38 @@ main {
 
 /* - - - - Nav bar styles - - - - */
 
+/* Styles burger toggle */
+
+#check {
+  display: none;
+}
+
+.burger-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 10px;
+}
+
+.checkbtn {
+  position: sticky;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.burger-line {
+  height: 4px;
+  width: 100%;
+  background-color: #333333;
+  border-radius: 2px;
+}
+
 /* Styles nav bar */
 
 nav {
@@ -42,6 +74,7 @@ nav {
   top: 0;
   width: 100%;
   padding: 8px 8px 0 8px;
+  border-bottom: 1px solid #333333;
 }
 
 /* Styles h1 in nav */
@@ -68,12 +101,18 @@ a:hover {
 .nav-list {
   list-style: none;
   padding: 0;
-  border-bottom: 1px solid #333333;
+  display: none;
 }
 
 .nav-list li {
   border-top: 1px solid #333333;
   padding: 10px;
+}
+
+/* Burger menu toggle */
+
+#check:checked ~ .nav-list {
+  display: block;
 }
 
 /* - - - - End nav bar styles - - - - */
@@ -134,6 +173,12 @@ footer {
 
   /* - - - - Nav bar styles - - - - */
 
+  /* Hides burger toggle */
+
+  .checkbtn {
+    display: none;
+  }
+
   /* Styles nav bar */
 
   nav {
@@ -142,6 +187,15 @@ footer {
     position: sticky; /* Keeps nav bar visible when scrolling */
     top: 8px;
     width: 100%;
+  }
+
+  /* Styles nav list */
+
+  .nav-list {
+    list-style: none;
+    padding: 0;
+    border-bottom: 1px solid #333333;
+    display: block;
   }
 
   /* - - - - End nav bar styles - - - - */
