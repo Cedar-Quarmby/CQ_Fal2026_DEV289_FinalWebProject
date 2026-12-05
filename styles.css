@@ -187,6 +187,7 @@ footer {
     position: sticky; /* Keeps nav bar visible when scrolling */
     top: 8px;
     width: 100%;
+    border-bottom: none;
   }
 
   /* Styles nav list */
